@@ -329,8 +329,8 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": null,
-  "lastShownStartupVersion": null,
+  "lastDismissedVersion": "4.1.0",
+  "lastShownStartupVersion": "4.1.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -500,40 +500,6 @@
     {
       "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
       "info": {
-        "id": "gpt-6.1-terra",
-        "displayName": "6.1 Terra",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1050000,
-          "output": 128000,
-          "input": 922000
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-10-26",
-        "cost": {
-          "input": 1,
-          "output": 5,
-          "cacheRead": 0.05,
-          "cacheWrite": 1.25
-        },
-        "description": "Efficient model that excels at visual understanding and computer use."
-      },
-      "configuredModelId": "cc771687-96e1-4bf8-b445-626fd4b54f73",
-      "configuredAt": 1794586413558
-    },
-    {
-      "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
-      "info": {
         "id": "gpt-6-sol",
         "displayName": "6 Sol",
         "modalities": {
@@ -602,72 +568,6 @@
     {
       "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
       "info": {
-        "id": "gpt-5.6-sol",
-        "displayName": "5.6 Sol",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1050000,
-          "output": 128000,
-          "input": 922000
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-07-09",
-        "cost": {
-          "input": 5,
-          "output": 30,
-          "cacheRead": 0.5
-        },
-        "description": "Legacy model for coding and everyday work."
-      },
-      "configuredModelId": "ce771cd9-1998-478f-b0cb-744ef6780b71",
-      "configuredAt": 1794586413559
-    },
-    {
-      "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
-      "info": {
-        "id": "gpt-5.6-terra",
-        "displayName": "5.6 Terra",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1050000,
-          "output": 128000,
-          "input": 922000
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-07-09",
-        "cost": {
-          "input": 2,
-          "output": 12,
-          "cacheRead": 0.2
-        },
-        "description": "Legacy balanced model for agentic coding."
-      },
-      "configuredModelId": "163389ac-1ce2-43f7-99f6-d5533e239790",
-      "configuredAt": 1794586413560
-    },
-    {
-      "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
-      "info": {
         "id": "gpt-5.6-luna",
         "displayName": "5.6 Luna",
         "modalities": {
@@ -697,6 +597,40 @@
       },
       "configuredModelId": "eaa9934d-2ddc-4b60-970e-536b4c381ec2",
       "configuredAt": 1794586413560
+    },
+    {
+      "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
+      "info": {
+        "id": "gpt-6.1-terra",
+        "displayName": "6.1 Terra",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-10-26",
+        "cost": {
+          "input": 0.25,
+          "output": 1.25,
+          "cacheRead": 0.05,
+          "cacheWrite": 0.3125
+        },
+        "description": "Efficient model that excels at visual understanding and computer use."
+      },
+      "configuredModelId": "30cdc3ef-70ba-468e-9ac7-95f372a39e4b",
+      "configuredAt": 1796018848565
     }
   ],
   "backends": {
@@ -704,11 +638,8 @@
       "enabledModels": [
         "08f54dc1-5ec7-4044-842c-c797a4b25ea8",
         "739f94b0-7f09-497e-be9b-3b1d17aa4817",
-        "cc771687-96e1-4bf8-b445-626fd4b54f73",
         "a5b0f5ee-ff15-46e3-9ff0-6a7deb70e944",
         "cd1c6d88-7f3e-4317-b71c-2a277b9394f5",
-        "ce771cd9-1998-478f-b0cb-744ef6780b71",
-        "163389ac-1ce2-43f7-99f6-d5533e239790",
         "eaa9934d-2ddc-4b60-970e-536b4c381ec2"
       ]
     }
@@ -855,11 +786,8 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
   "connectors": [],
