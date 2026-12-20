@@ -329,8 +329,8 @@
   "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
   "inlineEditCommands": [],
   "projectList": [],
-  "lastDismissedVersion": "4.1.1",
-  "lastShownStartupVersion": "4.1.2",
+  "lastDismissedVersion": "4.2.0",
+  "lastShownStartupVersion": "4.2.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -601,6 +601,39 @@
     {
       "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
       "info": {
+        "id": "gpt-6.3-astra",
+        "displayName": "6.3 Astra",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1050000,
+          "output": 128000,
+          "input": 922000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-12-11",
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cacheRead": 0.4,
+          "cacheWrite": 10
+        }
+      },
+      "configuredModelId": "477379bb-39e5-4858-b5f8-368373496f85",
+      "configuredAt": 1797329072941
+    },
+    {
+      "providerId": "dd5c39ea-eb4e-46b2-9e9f-49aede4df765",
+      "info": {
         "id": "gpt-6.1-terra",
         "displayName": "6.1 Terra",
         "modalities": {
@@ -629,8 +662,8 @@
         },
         "description": "Efficient model that excels at visual understanding and computer use."
       },
-      "configuredModelId": "30cdc3ef-70ba-468e-9ac7-95f372a39e4b",
-      "configuredAt": 1796018848565
+      "configuredModelId": "bc021adc-8841-465f-86cd-865cfb8b0214",
+      "configuredAt": 1797345722418
     }
   ],
   "backends": {
